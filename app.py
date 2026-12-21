@@ -1,5 +1,5 @@
 # Wyświetlanie wartości produktów
-st.subheader("💰 Wartość produktów")
+st.subheader(" Wartość produktów")
 
 st.dataframe(
     st.session_state["towary"],
